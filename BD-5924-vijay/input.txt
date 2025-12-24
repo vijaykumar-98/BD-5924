@@ -1,0 +1,5 @@
+Hello World!
+This is a sample input file.
+Node.js streams read data in chunks.
+Using streams is efficient for large files.
+End of file.
